@@ -43,7 +43,8 @@ Change this file: C:\kafka\bin\windows
 Name: kafka-server-start
 Open with notepad
 
-after opening write this below the line " @echo off"
+after opening write A below the  " @echo off" line.
+where A is given as follows:
 
 set KAFKA_HEAP_OPTS=-Xmx1G -Xms512M
 
