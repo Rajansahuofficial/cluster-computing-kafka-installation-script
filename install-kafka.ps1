@@ -35,6 +35,17 @@
     3. Run:  .\install-kafka.ps1
        Optional (install and start both services):  .\install-kafka.ps1 -Start
 
+
+    most imp , if error in kafka broker initiation
+    Troubleshooting:
+WMIC error:
+Change this file: C:\kafka\bin\windows
+Name: kafka-server-start
+Open with notepad
+
+set KAFKA_HEAP_OPTS=-Xmx1G -Xms512M
+
+
     You can customize the variables below before running.
 #>
 
