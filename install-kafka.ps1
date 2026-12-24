@@ -27,6 +27,11 @@
     USAGE:
     1. Right-click PowerShell and "Run as Administrator"
     2. Run:  Set-ExecutionPolicy Bypass -Scope Process -Force
+    
+    Navigate to the folder containing install-kafka.ps1(mostly inside downloads folder)
+    cd "C:\Users\hp\Downloads"
+    then
+    
     3. Run:  .\install-kafka.ps1
        Optional (install and start both services):  .\install-kafka.ps1 -Start
 
